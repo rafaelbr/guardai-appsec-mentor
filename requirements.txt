@@ -1,0 +1,3 @@
+# O lab usa apenas a biblioteca padrao do Python (sqlite3, unittest, json,
+# hashlib, subprocess). Nenhuma dependencia externa e necessaria para rodar
+# os testes: python -m unittest discover -s lab -p "test_*.py"

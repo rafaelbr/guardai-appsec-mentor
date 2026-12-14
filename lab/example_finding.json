@@ -1,0 +1,21 @@
+{
+  "id": "FINDING-001",
+  "title": "SQL Injection no login por concatenação de string",
+  "cwe": "CWE-89",
+  "owasp": "A03:2021 Injection",
+  "mitre": "T1190",
+  "severity": "high",
+  "cvss": 8.1,
+  "impact": "Permite bypass de autenticação e leitura de dados de outros usuários; a consulta montada por concatenação altera a lógica e devolve o primeiro registro, permitindo entrar como admin.",
+  "probability": "high",
+  "evidence": [
+    "lab/app.py:58-62 - consulta montada com f-string e entrada do usuário.",
+    "lab/app.py - payload \"' OR '1'='1' --\" autentica (test_sql_injection_bypasses_login)."
+  ],
+  "fix": "Usar consulta parametrizada e verificar o hash da senha (lab/app_fixed.py).",
+  "validation": [
+    "python -m unittest -v lab.test_app",
+    "O payload \"' OR '1'='1' --\" não autentica na versão corrigida."
+  ],
+  "status": "fixed"
+}

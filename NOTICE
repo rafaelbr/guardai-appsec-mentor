@@ -1,0 +1,15 @@
+# Créditos e escopo da licença
+
+Este repositório é uma especialização do [DIO Agent](https://github.com/digitalinnovationone/dio-agent), criado pela DIO e usado como base educacional.
+
+O projeto upstream não declara uma licença no repositório. Por isso, a licença MIT deste repositório se aplica apenas ao trabalho original de Rafael:
+
+- `skills/vulnerability-analysis/`;
+- `lab/`;
+- `docs/architecture.md`, `docs/runbook.md`, `docs/agent-threat-model.md`, `docs/mcp-roadmap.md` e `docs/evidence/`;
+- `agent/knowledge/security-basics.md`;
+- alterações em `README.md`, `AGENTS.md` e `agent/persona.md`.
+
+Os arquivos herdados do DIO Agent continuam sob os termos do projeto original. Se a DIO publicar uma licença para o DIO Agent, ela prevalece sobre este aviso para os arquivos correspondentes.
+
+O laboratório usa dados fictícios e não contém credenciais reais.
